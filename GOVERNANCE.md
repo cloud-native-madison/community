@@ -1,4 +1,4 @@
-# Cloud Native Madison Community Governance - DRAFT
+# Cloud Native Madison Community Governance
 
 ## Purpose & Core Intent
 This document is a working draft to establish a transparent framework for organizing **Cloud Native Madison**. Our goal is to enable sustainable growth, fair decision-making, and a clear path for contributors. This mission is realized through our [Cloud Native Campfire](https://github.com/cloud-native-campfire) series, anchored by our **Chat**, **Circle**, and **Connect** event formats. We prioritize a high-trust, low-ego environment where technologists can engage as peers, sharing messy real-world challenges without the pressure of sales pitches.
