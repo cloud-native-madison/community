@@ -24,18 +24,38 @@ Everyone who participates in our events.
 
 ### Volunteers
 Community members who help with specific tasks or events.
-* **How to become one:** * Express interest to any organizer.
+* **How to become one:**
+    * Express interest to any organizer.
     * Join 3 in-person or virtual events.
-* **Expectations:** * Complete committed tasks or communicate early if blocked.
+* **Expectations:** 
+    * Complete committed tasks or communicate early if blocked.
     * Follow guidance from team leads and help create a welcoming environment.
 
 ### Organizers
 The core team responsible for running Cloud Native Madison.
-* **How to become one:** * Active volunteers request consideration as an organizer.
+* **How to become one:**
+    * Active volunteers request consideration as an organizer.
     * Be nominated by an existing organizer.
     * Receive approval by supermajority (2/3) vote.
-* **Expectations:** *TO BE ESTABLISHED*
-* **Stepping Down & Emeritus Status:** *TO BE ESTABLISHED*
+* **Expectations:**
+    * Attend at least one weekly organizer sync per month.
+    * Help scout potential event spaces and share updates at every organizer sync you attend.
+    * Respond to async requests (Slack, email, docs) within 3 business days, and be prepared to address any outstanding items at the next organizer sync.
+* **Stepping Down & Emeritus Status:**
+    * If you're unable to meet expectations in a given month, let the other organizers know in advance or as soon as possible.
+    * After **60 days of inactivity** (no sync attendance, no updates, no async engagement), you'll be transitioned to Emeritus status.
+    * Emeritus organizers are no longer counted as active organizers, but are recognized and thanked for their past contributions.
+    * After **90 days of inactivity**, we'll kindly ask you to submit your resignation with the CNCF via the [Community Groups repo](https://github.com/cncf/communitygroups/issues).
+    * Returning to active status is welcome any time, just reach out to the organizer team.
+
+### Organizer Acknowledgement
+Current and incoming organizers are asked to acknowledge these expectations by submitting a pull request adding their name (and GitHub handle) to the list below.
+
+* Active Organizers:
+    * Ryan Etten – [@reedwritemany](https://github.com/reedwritemany)
+    * [Name] – [@github-handle](URL)
+
+_By submitting a PR to add your name to this list, you confirm that you have read and agree to the expectations outlined above._
 
 ### Community Fellows (Leadership Council)
 *TO BE ESTABLISHED*
