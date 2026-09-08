@@ -55,6 +55,8 @@ Current and incoming organizers are asked to acknowledge these expectations by s
 * Active Organizers:
     * Ryan Etten – [@reedwritemany](https://github.com/reedwritemany)
     * [Name] – [@github-handle](URL)
+    * [Name] – [@github-handle](URL)
+    * [Name] – [@github-handle](URL)
 
 _By submitting a PR to add your name to this list, you confirm that you have read and agree to the expectations outlined above._
 
