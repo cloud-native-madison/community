@@ -41,6 +41,7 @@ The core team responsible for running Cloud Native Madison.
     * Attend at least one weekly organizer sync per month.
     * Help scout potential event spaces and share updates at every organizer sync you attend.
     * Respond to async requests (Slack, email, docs) within 3 business days, and be prepared to address any outstanding items at the next organizer sync.
+    * [COMING SOON] Join one functional team, leading those areas of responsibility and sharing updates at every organizer sync you attend.
 * **Stepping Down & Emeritus Status:**
     * If you're unable to meet expectations in a given month, let the other organizers know in advance or as soon as possible.
     * After **60 days of inactivity** (no sync attendance, no updates, no async engagement), you'll be transitioned to Emeritus status.
